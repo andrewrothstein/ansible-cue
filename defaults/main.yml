@@ -1,5 +1,5 @@
 ---
-cue_ver: 0.18.0
+cue_ver: 0.18.1
 cue_arch_map:
   aarch64: arm64
   arm64: arm64
@@ -509,3 +509,16 @@ cue_checksums:
     windows_amd64: sha256:c2b17fc673b1395704cf4db657327c5f9da831edab5164531ec315ba05bb95b4
     # https://github.com/cue-lang/cue/releases/download/v0.18.0/cue_v0.18.0_windows_arm64.zip
     windows_arm64: sha256:77e3ec0cb46bfbbf76967bd1bbdb94769084ddf489d77504f0c6a26e51d5ac82
+  '0.18.1':
+    # https://github.com/cue-lang/cue/releases/download/v0.18.1/cue_v0.18.1_darwin_amd64.tar.gz
+    darwin_amd64: sha256:157a2c72234f8442eed708dd78c4494c51cab497fcf9fc93413c3fde2e41e8ae
+    # https://github.com/cue-lang/cue/releases/download/v0.18.1/cue_v0.18.1_darwin_arm64.tar.gz
+    darwin_arm64: sha256:c12ca54c1badddea1422e14c5a1276abc38b107e1cf32b4aeb2df57403f78347
+    # https://github.com/cue-lang/cue/releases/download/v0.18.1/cue_v0.18.1_linux_amd64.tar.gz
+    linux_amd64: sha256:94ea726212617b7bcfaca76d93f4750828c5f4998e52f787d04f14ac159dde39
+    # https://github.com/cue-lang/cue/releases/download/v0.18.1/cue_v0.18.1_linux_arm64.tar.gz
+    linux_arm64: sha256:a1bf67ed18efb1d8ba1d76c15246bd8e948765860add6067b0bab383b1380be1
+    # https://github.com/cue-lang/cue/releases/download/v0.18.1/cue_v0.18.1_windows_amd64.zip
+    windows_amd64: sha256:90e90e51bdfdaa55922071b0df2ca40b9cef9f8b72d3e803c711b0b1368465e5
+    # https://github.com/cue-lang/cue/releases/download/v0.18.1/cue_v0.18.1_windows_arm64.zip
+    windows_arm64: sha256:72b8c53078c15f8d13c525aee30ba08390f26ff6d94fcb8e96fd7d651c0b9a25
